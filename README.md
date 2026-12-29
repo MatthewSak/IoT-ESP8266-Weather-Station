@@ -24,3 +24,9 @@ The cabled probe let me keep the ESP8266, wiring breakout, and USB power indoors
 ## Verification
 
 I placed the probe at the window and checked that both Adafruit IO histories received readings. Separate feeds made it possible to see which measurement stopped updating if one failed.
+
+## Engineering report and project files
+
+[Engineering report (PDF)](docs/engineering-report.pdf) · [Report source (Markdown)](docs/engineering-report.md)
+
+- [Validation files and setup evidence](validation/README.md)
