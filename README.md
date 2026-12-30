@@ -8,14 +8,9 @@ A USB-powered station that records temperature and relative humidity near a wind
 
 ## How samples reach Adafruit IO
 
-```mermaid
-flowchart TD
-    probe["AM2315 temperature and humidity probe"] -->|I2C| esp["ESP8266 Arduino sketch"]
-    esp -->|115200 baud| serial["Local serial monitor"]
-    esp -->|Wi-Fi| aio["Adafruit IO"]
-    aio --> temp["Temperature_AM2315 · degrees Celsius"]
-    aio --> hum["Humidity_AM2315 · percent relative humidity"]
-```
+<img src="docs/diagrams/weather-station-data-path.png" width="592" alt="The ESP8266 reads an AM2315 over I2C, reports over serial, and sends temperature and humidity to Adafruit IO over Wi-Fi.">
+
+[Editable diagram source](docs/diagrams/weather-station-data-path.mmd)
 
 The sketch reads both values together, prints them to serial, and publishes them to separate feed histories. A two-second pause precedes the publish calls and a 15-minute delay follows them, so the next reading comes a little over 15 minutes later. [Sampling loop](ESP8266Weather.ino#L51-L73)
 

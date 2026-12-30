@@ -1,0 +1,6 @@
+flowchart TD
+    probe["AM2315 temperature and humidity probe"] -->|I2C| esp["ESP8266 Arduino sketch"]
+    esp -->|115200 baud| serial["Local serial monitor"]
+    esp -->|Wi-Fi| aio["Adafruit IO"]
+    aio --> temp["Temperature_AM2315 · degrees Celsius"]
+    aio --> hum["Humidity_AM2315 · percent relative humidity"]
