@@ -47,6 +47,6 @@ The sketch adapts Todd Treece's Adafruit IO Publish Example. The original MIT no
 
 ## Engineering report and project files
 
-[Engineering report (PDF)](docs/engineering-report.pdf) · [Report source (Markdown)](docs/engineering-report.md)
+[Engineering report (PDF)](docs/engineering-report.pdf) · [LaTeX source](docs/engineering-report.tex)
 
 - [Validation files and setup evidence](validation/README.md)
